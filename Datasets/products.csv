@@ -1,0 +1,31 @@
+product_id,product_name,category,price
+1,Wireless Mouse,Electronics,799
+2,Bluetooth Speaker,Electronics,1499
+3,USB Cable,Electronics,299
+4,Laptop Stand,Electronics,1199
+5,Smart Watch,Electronics,3999
+6,Headphones,Electronics,1999
+7,Monitor,Electronics,8999
+8,Keyboard,Electronics,999
+9,Power Bank,Electronics,1599
+10,Webcam,Electronics,2499
+11,Coffee Maker,Home,3499
+12,Vacuum Cleaner,Home,6999
+13,Desk Lamp,Home,899
+14,Water Bottle,Home,499
+15,Bedsheet,Home,1299
+16,Cookware Set,Home,2799
+17,Storage Box,Home,699
+18,Air Fryer,Home,5999
+19,Face Cream,Beauty,599
+20,Shampoo,Beauty,399
+21,Perfume,Beauty,1499
+22,Sunscreen,Beauty,699
+23,Moisturizer,Beauty,799
+24,Hair Dryer,Beauty,2199
+25,Running Shoes,Fashion,2999
+26,T-Shirt,Fashion,799
+27,Backpack,Fashion,1799
+28,Jeans,Fashion,1999
+29,Yoga Mat,Sports,999
+30,Dumbbells,Sports,2499
